@@ -1,4 +1,4 @@
-# Class : Dialog
+
 The class `Dialog` contains 3 methods at the moment.
 It is in the package `simplefxdialog`.
 The functions it contains:
