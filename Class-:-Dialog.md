@@ -5,3 +5,5 @@ The functions it contains:
 * `okCancelDialog(int Image, String title, String text)` - returns boolean
 * `okDialog(int Image, String title, String text)` - returns boolean
 * `formDialog(int Image, String title, String text)` - returns String
+
+Source code at : [github repo](https://github.com/LukeOnuke/SimpleFxDialog/blob/master/SimpleFxDialog/src/simplefxdialog/Dialog.java)
