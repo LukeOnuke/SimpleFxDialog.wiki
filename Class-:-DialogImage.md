@@ -1,8 +1,9 @@
 ## Info
-package : `simplefxdialog.img`
-declared : `public class DialogImage`
+Package : `simplefxdialog.img`
 
+Declared : `public class DialogImage`
 
+Contains the image codes in global variables for easy usage
 
 ## Contains
 ### Global Variable : error
