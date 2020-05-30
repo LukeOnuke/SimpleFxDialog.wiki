@@ -1,8 +1,8 @@
-# The home page of the SimpleFxDialog wiki.
 
-SimpleFxDialogs is short for **Simple** Java**FX** **Dialogs**. 
+![Logo of Simple Fx Dialog](https://i.imgur.com/VYplHQ4.png)
 
-It supports Java8.
+SimpleFxDialogs is short for **Simple** Java**FX** **Dialogs**.
 
-***The wiki is currently in development***
-_This page is currently uncomplete (or a stub)_
+Library was first released on 26. May 2020
+
+Currently only tested on java-8
