@@ -4,4 +4,4 @@ Returns : a string of what did the user type into the textbox or null if the use
 
 Syntax : `okCancelDialog(int Image, String title, String text)`
 
-Class : Dialog
+Class : `Dialog`
