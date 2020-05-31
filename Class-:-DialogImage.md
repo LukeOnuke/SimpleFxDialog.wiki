@@ -5,6 +5,8 @@ Declared : `public class DialogImage`
 
 Contains the image codes in global variables for easy usage
 
+[Source code](https://github.com/LukeOnuke/SimpleFxDialog/blob/master/SimpleFxDialog/src/simplefxdialog/img/DialogImage.java)
+
 ## Contains
 ### Global Variable : error
 Is equal to `0` `(error = 0)`
