@@ -4,3 +4,5 @@ Returns : A bool that is true when the user pressed ok and false if the user exi
 
 Syntax:
  `okDialog(int Image, String title, String text)`
+
+Class : `Dialog`
