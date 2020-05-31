@@ -5,3 +5,5 @@ Returns : boolean that is true if the user pressed ok and false if the user pres
 Syntax:
 
 `okCancelDialog(int Image, String title, String text)`
+
+Class : `Dialog`
