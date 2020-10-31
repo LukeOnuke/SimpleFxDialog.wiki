@@ -13,4 +13,4 @@
 [Exception : NotSupportedException](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Exception-:-NotSupportedException)
 
 [Exception : NotSupportedException](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Class-:-TrayDialog)
-- [Method : aboutDialog()](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Method-:-displayTrayNotification())
+- [Method : displayTrayNotification()](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Method-:-displayTrayNotification())
