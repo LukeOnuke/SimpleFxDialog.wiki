@@ -9,3 +9,5 @@
 - [Method : aboutDialog()](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Method-:-aboutDialog)
 
 [Class : DialogImage](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Class-:-DialogImage)
+
+[Exception : NotSupportedException](https://github.com/LukeOnuke/SimpleFxDialog/wiki/Exception-:-NotSupportedException)
